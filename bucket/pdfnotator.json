@@ -1,5 +1,5 @@
 {
-    "version": "0.8.1",
+    "version": "0.8.2",
     "description": "PDF viewer for pair-designing Typst documents with AI coding agents via MCP",
     "homepage": "https://github.com/oberbichler/pdfnotator",
     "license": "ISC",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oberbichler/pdfnotator/releases/download/v0.8.1/PDFnotator_0.8.1_x64-setup.exe#/dl.7z",
-            "hash": "d5d90caa69305c0e3567f099db17be4b986272ae807f6bde28049244412af2fc"
+            "url": "https://github.com/oberbichler/pdfnotator/releases/download/v0.8.2/PDFnotator_0.8.2_x64-setup.exe#/dl.7z",
+            "hash": "fa096e5e2a222049065d6a4e6a0a361bd49a23f6ab190b711afe9c3fdc9c92fa"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
